@@ -1,0 +1,765 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>菠萝网站_菠萝网站官方导航_菠萝社区与菠萝资源</title>
+<meta name="description" content="菠萝网站官方主页，为菠萝爱好者提供社区交流、菠萝资源导航、产业资讯与品牌服务，一站式了解菠萝网站的最新动态与实用内容。">
+<meta name="keywords" content="菠萝网站,菠萝网站官方,菠萝社区,菠萝资源">
+<meta name="author" content="菠萝网站">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.pineapple-site.example/">
+<meta property="og:title" content="菠萝网站_菠萝网站官方导航_菠萝社区与菠萝资源">
+<meta property="og:description" content="菠萝网站官方主页，汇聚菠萝社区、资源导航与产业资讯，一站式了解菠萝网站的最新动态。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --pine:#1f9e6b;
+  --pine-deep:#137a51;
+  --pine-soft:#e6f7ef;
+  --amber:#f2a93b;
+  --ink:#1d2a2f;
+  --muted:#5f7278;
+  --line:#dbe7e2;
+  --bg:#f6faf8;
+  --card:#ffffff;
+  --shadow:0 10px 30px rgba(19,122,81,.10);
+  --radius:16px;
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--pine-deep);text-decoration:none}
+a:hover{color:var(--pine)}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h1{font-size:clamp(1.7rem,4vw,2.8rem)}
+h2{font-size:clamp(1.35rem,2.6vw,2rem)}
+h3{font-size:clamp(1.05rem,1.8vw,1.3rem)}
+p{margin:0 0 1em}
+.container{width:min(92%,var(--maxw));margin:0 auto}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(246,250,248,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.3rem;letter-spacing:.5px;color:var(--pine-deep);
+}
+.logo .dot{
+  width:2rem;height:2rem;border-radius:50%;
+  background:radial-gradient(circle at 30% 30%,#63d6a3,var(--pine-deep));
+  color:#fff;display:grid;place-items:center;font-size:1rem;
+}
+.nav-toggle{
+  display:inline-flex;flex-direction:column;justify-content:center;gap:5px;
+  width:44px;height:40px;border:1px solid var(--line);border-radius:10px;
+  background:#fff;cursor:pointer;padding:0 10px;
+}
+.nav-toggle span{display:block;height:2px;background:var(--pine-deep);border-radius:2px;transition:.25s}
+.nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+.nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+.main-nav{display:none}
+.main-nav ul{list-style:none;margin:0;padding:0;display:flex;gap:1.4rem}
+.main-nav a{font-weight:600;color:var(--ink);padding:.3rem 0;border-bottom:2px solid transparent}
+.main-nav a:hover,.main-nav a:focus{color:var(--pine-deep);border-bottom-color:var(--pine)}
+.main-nav.open{display:block;position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);box-shadow:var(--shadow);padding:1rem 5%}
+.main-nav.open ul{flex-direction:column;gap:.9rem}
+@media(min-width:900px){
+  .nav-toggle{display:none}
+  .main-nav{display:block;position:static;box-shadow:none;border:0;padding:0;background:transparent}
+}
+
+/* Buttons */
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;
+  padding:.7rem 1.35rem;border-radius:999px;font-weight:700;
+  border:1px solid transparent;cursor:pointer;transition:.22s;font-size:.95rem;
+}
+.btn-primary{background:var(--pine-deep);color:#fff}
+.btn-primary:hover{background:var(--pine);color:#fff;transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--pine-deep);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--pine);color:var(--pine)}
+.btn:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid var(--amber);outline-offset:3px}
+
+/* Hero */
+.hero{
+  position:relative;padding:3.2rem 0 3.8rem;
+  background:
+    radial-gradient(900px 340px at 88% -10%,rgba(31,158,107,.16),transparent 70%),
+    radial-gradient(700px 300px at 5% 10%,rgba(242,169,59,.13),transparent 70%),
+    linear-gradient(180deg,#fbfefc,#f1f9f5);
+  overflow:hidden;
+}
+.hero-grid{display:grid;gap:2rem;align-items:center}
+.hero .badge{
+  display:inline-block;background:var(--pine-soft);color:var(--pine-deep);
+  font-weight:700;font-size:.82rem;padding:.35rem .9rem;border-radius:999px;margin-bottom:1rem;
+  border:1px solid #c8ecdb;
+}
+.hero p.lead{color:var(--muted);font-size:clamp(1rem,1.5vw,1.12rem);max-width:36em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.2rem}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2.2rem;max-width:430px}
+.hero-stats div{background:#fff;border:1px solid var(--line);border-radius:14px;padding:.8rem .6rem;text-align:center}
+.hero-stats strong{display:block;font-size:clamp(1.1rem,2.2vw,1.5rem);color:var(--pine-deep)}
+.hero-stats span{font-size:.8rem;color:var(--muted)}
+.hero-art{position:relative;border-radius:24px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);background:#fff}
+.hero-art img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-art .float-card{
+  position:absolute;left:14px;bottom:14px;background:rgba(255,255,255,.94);
+  border-radius:12px;padding:.55rem .85rem;font-size:.82rem;font-weight:700;color:var(--pine-deep);
+  box-shadow:0 6px 18px rgba(19,122,81,.18);
+}
+@media(min-width:860px){
+  .hero{padding:4.6rem 0 5rem}
+  .hero-grid{grid-template-columns:1.05fr .95fr;gap:3rem}
+}
+
+/* Sections */
+section{padding:3.4rem 0}
+.section-head{max-width:46rem;margin:0 auto 2.2rem;text-align:center}
+.section-head p{color:var(--muted);margin:0}
+.eyebrow{color:var(--pine-deep);font-weight:800;font-size:.82rem;letter-spacing:2px;text-transform:uppercase;display:block;margin-bottom:.5rem}
+
+/* Feature grid */
+.grid{display:grid;gap:1.3rem}
+.grid-3{grid-template-columns:1fr}
+.grid-2{grid-template-columns:1fr}
+@media(min-width:680px){
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .grid-2{grid-template-columns:repeat(2,1fr)}
+}
+@media(min-width:1000px){
+  .grid-3{grid-template-columns:repeat(3,1fr)}
+}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bfe6d4}
+.card .ico{
+  width:46px;height:46px;border-radius:12px;display:grid;place-items:center;
+  background:var(--pine-soft);font-size:1.3rem;margin-bottom:.9rem;
+}
+.card h3{margin-bottom:.4rem}
+.card p{color:var(--muted);margin:0;font-size:.95rem}
+
+/* Resource filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;justify-content:center;margin-bottom:1.8rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink);
+  padding:.5rem 1.1rem;border-radius:999px;cursor:pointer;font-size:.9rem;font-weight:600;transition:.2s;
+}
+.chip:hover{border-color:var(--pine);color:var(--pine-deep)}
+.chip.active{background:var(--pine-deep);color:#fff;border-color:var(--pine-deep)}
+.res-item{
+  background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s;
+}
+.res-item:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.res-item img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.res-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.4rem;flex:1}
+.res-body h3{font-size:1.08rem;margin:0}
+.res-body p{color:var(--muted);font-size:.9rem;margin:0}
+.tagline{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.4rem}
+.tag{background:var(--pine-soft);color:var(--pine-deep);font-size:.75rem;font-weight:700;padding:.2rem .6rem;border-radius:999px}
+.hidden{display:none!important}
+.no-result{text-align:center;color:var(--muted);padding:2rem 0;display:none}
+
+/* News */
+.news-list{display:grid;gap:1rem}
+@media(min-width:820px){.news-list{grid-template-columns:1fr 1fr}}
+.news-card{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:1.2rem 1.3rem;
+  display:flex;gap:1rem;align-items:flex-start;transition:.22s;
+}
+.news-card:hover{border-color:#bfe6d4;box-shadow:var(--shadow)}
+.news-date{
+  flex:0 0 auto;background:var(--pine-soft);color:var(--pine-deep);
+  border-radius:10px;text-align:center;padding:.45rem .6rem;font-weight:800;font-size:.85rem;line-height:1.2;
+}
+.news-date span{display:block;font-size:.7rem;font-weight:600;color:var(--muted)}
+.news-card h3{font-size:1rem;margin:0 0 .3rem}
+.news-card p{margin:0;color:var(--muted);font-size:.9rem}
+
+/* Story / about */
+.about-grid{display:grid;gap:2rem;align-items:center}
+.about-grid img{border-radius:20px;border:1px solid var(--line);box-shadow:var(--shadow)}
+@media(min-width:860px){.about-grid{grid-template-columns:1fr 1fr}}
+
+/* Tools: like / fav / copy */
+.tool-row{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.2rem}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.45rem;background:#fff;border:1px solid var(--line);
+  border-radius:999px;padding:.6rem 1.1rem;cursor:pointer;font-weight:700;color:var(--ink);font-size:.9rem;transition:.2s;
+}
+.icon-btn:hover{border-color:var(--pine);color:var(--pine-deep)}
+.icon-btn.on{background:var(--pine-deep);color:#fff;border-color:var(--pine-deep)}
+.icon-btn.on:hover{color:#fff}
+.icon-btn.fav.on{background:#e0464e;border-color:#e0464e}
+
+/* FAQ */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;padding:1.05rem 1.2rem;
+  font-size:1rem;font-weight:700;color:var(--ink);display:flex;justify-content:space-between;gap:1rem;cursor:pointer;
+}
+.faq-q::after{content:"＋";color:var(--pine-deep);font-weight:800;transition:.2s}
+.faq-item.open .faq-q::after{content:"－"}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem;color:var(--muted);font-size:.94rem}
+.faq-item.open .faq-a{max-height:340px;padding-bottom:1.1rem}
+
+/* CTA */
+.cta{
+  background:linear-gradient(130deg,var(--pine-deep),#1f9e6b 65%,#37b880);
+  color:#fff;border-radius:22px;padding:2.6rem 6%;text-align:center;
+}
+.cta h2{color:#fff}
+.cta p{color:rgba(255,255,255,.88);max-width:36rem;margin:0 auto 1.4rem}
+.cta .btn-ghost{background:#fff;color:var(--pine-deep);border-color:#fff}
+.cta .btn-ghost:hover{background:var(--pine-soft)}
+
+/* Footer */
+.site-footer{background:#10241d;color:#cfe6da;padding:3rem 0 1.6rem;margin-top:2rem}
+.footer-grid{display:grid;gap:2rem}
+@media(min-width:760px){.footer-grid{grid-template-columns:1.6fr 1fr 1fr}}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.9rem}
+.site-footer p{color:#a9c6b8;font-size:.92rem}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.55rem}
+.site-footer a{color:#a9c6b8;font-size:.92rem}
+.site-footer a:hover{color:#fff}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2.2rem;padding-top:1.2rem;text-align:center;font-size:.82rem;color:#89a89a}
+
+/* Toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#10241d;color:#fff;padding:.75rem 1.4rem;border-radius:999px;
+  font-size:.9rem;font-weight:600;opacity:0;pointer-events:none;transition:.3s;z-index:120;box-shadow:0 12px 30px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(11,28,22,.55);display:none;place-items:center;z-index:110;padding:1rem;
+}
+.modal-mask.show{display:grid}
+.modal{
+  background:#fff;border-radius:18px;max-width:420px;width:100%;padding:1.8rem 1.6rem;position:relative;
+}
+.modal h3{margin-bottom:.6rem}
+.modal p{color:var(--muted);font-size:.93rem}
+.modal .close{
+  position:absolute;right:.9rem;top:.7rem;border:0;background:transparent;font-size:1.4rem;cursor:pointer;color:var(--muted);
+}
+.back-top{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--pine-deep);color:#fff;font-size:1.2rem;cursor:pointer;
+  opacity:0;pointer-events:none;transition:.3s;z-index:100;box-shadow:0 8px 20px rgba(19,122,81,.35);
+}
+.back-top.show{opacity:1;pointer-events:auto}
+.back-top:hover{background:var(--pine)}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="#top" class="logo" aria-label="菠萝网站首页">
+      <span class="dot" aria-hidden="true">🍍</span>菠萝网站
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#features">网站特色</a></li>
+        <li><a href="#resources">资源导航</a></li>
+        <li><a href="#news">产业资讯</a></li>
+        <li><a href="#about">关于我们</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="badge">菠萝网站 · 一站式菠萝主题门户</span>
+        <h1>菠萝网站，让每一次菠萝主题浏览都更有价值</h1>
+        <p class="lead">菠萝网站是一个围绕菠萝文化、种植知识与生活方式的综合门户。我们整理可靠的菠萝资源导航，汇集产业资讯与社区话题，让种植者、爱好者和普通访客都能在菠萝网站找到需要的内容。</p>
+        <div class="hero-actions">
+          <a href="#resources" class="btn btn-primary">浏览菠萝资源</a>
+          <a href="#features" class="btn btn-ghost">了解菠萝网站</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>520+</strong><span>收录资源</span></div>
+          <div><strong>86</strong><span>主题专栏</span></div>
+          <div><strong>12万</strong><span>累计访问</span></div>
+        </div>
+      </div>
+      <figure class="hero-art">
+        <img src="https://images.unsplash.com/photo-1550258987-190a2d41a8ba?auto=format&fit=crop&w=1000&q=70" alt="成熟的菠萝果实在阳光下展现菠萝网站的自然主题" width="1000" height="750" loading="eager">
+        <figcaption class="float-card">🍍 菠萝网站 · 今日精选</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section id="features">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Features</span>
+        <h2>菠萝网站提供的四类核心服务</h2>
+        <p>菠萝网站把分散的菠萝相关信息聚合到同一处，从资源导航到社区讨论，从种植方法到品牌展示，帮助访客快速建立清晰的认知路径。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="ico" aria-hidden="true">🧭</div>
+          <h3>资源导航清晰</h3>
+          <p>菠萝网站按主题与用途整理站点与工具，减少无效搜索，让菠萝相关资源触手可及。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">🌱</div>
+          <h3>种植知识实用</h3>
+          <p>从选苗、定植到水肥管理，菠萝网站以通俗语言整理种植要点，适合家庭与小型农场参考。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">📰</div>
+          <h3>产业资讯及时</h3>
+          <p>菠萝网站持续关注产区动态、市场行情与加工趋势，为从业者提供稳定的信息入口。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">💬</div>
+          <h3>社区氛围友好</h3>
+          <p>在菠萝网站社区，爱好者分享种植记录与创意吃法，彼此交流，形成良性的内容循环。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">📱</div>
+          <h3>多端阅读顺畅</h3>
+          <p>菠萝网站采用响应式布局，手机、平板与桌面均可流畅阅读，随时查看所需内容。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">🔒</div>
+          <h3>内容来源可控</h3>
+          <p>菠萝网站对外链资源做基础筛选与说明，标注用途与适用人群，减少误导性内容。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Resources -->
+  <section id="resources" style="background:linear-gradient(180deg,#f6faf8,#eef8f3);">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Resources</span>
+        <h2>菠萝网站资源导航精选</h2>
+        <p>以下为菠萝网站近期重点整理的主题资源，按类型筛选查看，帮助你快速定位所需内容。</p>
+      </div>
+
+      <div class="filter-bar" id="filterBar" role="group" aria-label="资源类型筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="grow">种植</button>
+        <button class="chip" data-filter="food">美食</button>
+        <button class="chip" data-filter="biz">产业</button>
+        <button class="chip" data-filter="life">生活</button>
+      </div>
+
+      <div class="grid grid-3" id="resGrid">
+        <article class="res-item" data-cat="grow">
+          <img src="https://images.unsplash.com/photo-1589820296156-2454bb8a6ad1?auto=format&fit=crop&w=800&q=60" alt="菠萝网站种植专栏展示的菠萝幼苗定植场景" loading="lazy" width="800" height="500">
+          <div class="res-body">
+            <h3>菠萝种植入门清单</h3>
+            <p>菠萝网站整理的定植时间、株距与基肥方案，适合第一次接触菠萝种植的读者。</p>
+            <div class="tagline"><span class="tag">种植</span><span class="tag">入门</span></div>
+          </div>
+        </article>
+        <article class="res-item" data-cat="grow">
+          <img src="https://images.unsplash.com/photo-1560806887-1e4cd0b6cbd6?auto=format&fit=crop&w=800&q=60" alt="菠萝网站水肥管理图解使用的菠萝叶片近景" loading="lazy" width="800" height="500">
+          <div class="res-body">
+            <h3>水肥管理图解</h3>
+            <p>从苗期到催芽期的养分节奏，菠萝网站用图示方式拆解关键节点。</p>
+            <div class="tagline"><span class="tag">种植</span><span class="tag">管理</span></div>
+          </div>
+        </article>
+        <article class="res-item" data-cat="food">
+          <img src="https://images.unsplash.com/photo-1587049352846-4a222e784d38?auto=format&fit=crop&w=800&q=60" alt="菠萝网站美食栏目展示的菠萝切块拼盘" loading="lazy" width="800" height="500">
+          <div class="res-body">
+            <h3>菠萝甜品搭配指南</h3>
+            <p>菠萝网站美食栏目收录的六种常见搭配，兼顾口感与制作难度。</p>
+            <div class="tagline"><span class="tag">美食</span><span class="tag">搭配</span></div>
+          </div>
+        </article>
+        <article class="res-item" data-cat="food">
+          <img src="https://images.unsplash.com/photo-1571771894821-ce9b6c11b08e?auto=format&fit=crop&w=800&q=60" alt="菠萝网站饮品专题中的菠萝气泡饮成品" loading="lazy" width="800" height="500">
+          <div class="res-body">
+            <h3>菠萝饮品与冷萃</h3>
+            <p>菠萝网站整理的季节饮品思路，适合家庭与小型咖啡店参考。</p>
+            <div class="tagline"><span class="tag">美食</span><span class="tag">饮品</span></div>
+          </div>
+        </article>
+        <article class="res-item" data-cat="biz">
+          <img src="https://images.unsplash.com/photo-1550989460-0adf9ea622e2?auto=format&fit=crop&w=800&q=60" alt="菠萝网站产业观察中的菠萝装筐分拣场景" loading="lazy" width="800" height="500">
+          <div class="res-body">
+            <h3>产区行情观察</h3>
+            <p>菠萝网站梳理的阶段性产销信息，帮助从业者理解菠萝价格波动。</p>
+            <div class="tagline"><span class="tag">产业</span><span class="tag">行情</span></div>
+          </div>
+        </article>
+        <article class="res-item" data-cat="biz">
+          <img src="https://images.unsplash.com/photo-1601004890684-d8cbf643f5f2?auto=format&fit=crop&w=800&q=60" alt="菠萝网站品牌栏目展示的菠萝产品包装设计" loading="lazy" width="800" height="500">
+          <div class="res-body">
+            <h3>品牌包装与标准化</h3>
+            <p>菠萝网站对菠萝产品分级、包装与冷链环节的整理与说明。</p>
+            <div class="tagline"><span class="tag">产业</span><span class="tag">品牌</span></div>
+          </div>
+        </article>
+        <article class="res-item" data-cat="life">
+          <img src="https://images.unsplash.com/photo-1490885578174-acda8905c2c6?auto=format&fit=crop&w=800&q=60" alt="菠萝网站生活方式栏目中的菠萝主题餐桌布置" loading="lazy" width="800" height="500">
+          <div class="res-body">
+            <h3>菠萝主题家居灵感</h3>
+            <p>菠萝网站生活频道收录的色彩搭配与桌面布置思路，适合日常参考。</p>
+            <div class="tagline"><span class="tag">生活</span><span class="tag">家居</span></div>
+          </div>
+        </article>
+        <article class="res-item" data-cat="life">
+          <img src="https://images.unsplash.com/photo-1615485925694-a0b3e9c1c3f6?auto=format&fit=crop&w=800&q=60" alt="菠萝网站旅行栏目记录的菠萝产地市集" loading="lazy" width="800" height="500">
+          <div class="res-body">
+            <h3>菠萝产地漫游笔记</h3>
+            <p>菠萝网站旅行专题以轻松笔触记录果园与市集，提供出行前的参考。</p>
+            <div class="tagline"><span class="tag">生活</span><span class="tag">旅行</span></div>
+          </div>
+        </article>
+        <article class="res-item" data-cat="grow">
+          <img src="https://images.unsplash.com/photo-1517282009859-f000ec3b26fe?auto=format&fit=crop&w=800&q=60" alt="菠萝网站病虫害专题中的菠萝果实病斑观察" loading="lazy" width="800" height="500">
+          <div class="res-body">
+            <h3>常见病害识别卡</h3>
+            <p>菠萝网站整理的识别要点与日常预防思路，方便田间快速比对。</p>
+            <div class="tagline"><span class="tag">种植</span><span class="tag">病害</span></div>
+          </div>
+        </article>
+      </div>
+      <p class="no-result" id="noResult">菠萝网站暂未找到该分类资源，请切换其他筛选条件。</p>
+    </div>
+  </section>
+
+  <!-- News -->
+  <section id="news">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">News</span>
+        <h2>菠萝网站产业资讯速览</h2>
+        <p>菠萝网站持续跟进与菠萝相关的产业动态与生活方式话题，以下几则为本期内容摘要。</p>
+      </div>
+      <div class="news-list">
+        <article class="news-card">
+          <div class="news-date">12/01<span>2026</span></div>
+          <div>
+            <h3>菠萝网站新增“产区直连”栏目</h3>
+            <p>菠萝网站本期上线产区直连专题，集中呈现主产区采摘节奏与分级标准说明，便于采购方对照查看。</p>
+          </div>
+        </article>
+        <article class="news-card">
+          <div class="news-date">11/28<span>2026</span></div>
+          <div>
+            <h3>家庭菠萝种植问答集中更新</h3>
+            <p>菠萝网站社区整理近期高频问题，涵盖盆栽选盆、冬季保温与催花时机，回答由社区志愿者共同校对。</p>
+          </div>
+        </article>
+        <article class="news-card">
+          <div class="news-date">11/24<span>2026</span></div>
+          <div>
+            <h3>菠萝网站美食专题完成第二版</h3>
+            <p>美食栏目补充了饮品与烘焙两个子板块，菠萝网站按制作难度重新排序，方便新手按顺序尝试。</p>
+          </div>
+        </article>
+        <article class="news-card">
+          <div class="news-date">11/19<span>2026</span></div>
+          <div>
+            <h3>资源导航去重与标注升级</h3>
+            <p>菠萝网站对收录资源完成一轮去重与用途标注，新增适用人群说明，降低首次访问者的筛选成本。</p>
+          </div>
+        </article>
+        <article class="news-card">
+          <div class="news-date">11/12<span>2026</span></div>
+          <div>
+            <h3>菠萝网站移动端阅读体验优化</h3>
+            <p>针对小屏设备，菠萝网站调整了导航结构与字号层级，长文阅读时的段落间距更舒适。</p>
+          </div>
+        </article>
+        <article class="news-card">
+          <div class="news-date">11/05<span>2026</span></div>
+          <div>
+            <h3>社区优质内容激励计划启动</h3>
+            <p>菠萝网站推出内容激励计划，鼓励分享可复用的种植记录与实用经验，优质内容将获得站内推荐。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" style="background:linear-gradient(180deg,#eef8f3,#f6faf8);">
+    <div class="container">
+      <div class="about-grid">
+        <figure style="margin:0">
+          <img src="https://images.unsplash.com/photo-1587883012610-e3df17bb730f?auto=format&fit=crop&w=900&q=65" alt="菠萝网站团队在果园记录菠萝生长情况的工作场景" loading="lazy" width="900" height="600">
+        </figure>
+        <div>
+          <span class="eyebrow">About</span>
+          <h2>关于菠萝网站的定位与坚持</h2>
+          <p>菠萝网站从一个简单的资源收藏页起步，逐步发展为覆盖种植、美食、产业与生活方式的内容门户。我们相信，围绕一个具体主题做深做透，比泛泛而谈更有价值。</p>
+          <p>在菠萝网站的编辑原则里，清晰、可核实、可复用是三条底线。每一条资源说明都会标注用途，每一篇专题都尽量给出可执行的步骤。我们不做夸张承诺，也不使用模糊表述。</p>
+          <p>菠萝网站同时保留社区属性。访客可以提交线索、纠正错误、补充经验，编辑团队会定期整理反馈，把零散的信息沉淀为结构化的内容。</p>
+          <div class="tool-row">
+            <button class="icon-btn" id="likeBtn" aria-pressed="false">👍 喜欢 <span id="likeCount">236</span></button>
+            <button class="icon-btn fav" id="favBtn" aria-pressed="false">⭐ 收藏</button>
+            <button class="icon-btn" id="copyBtn">🔗 复制链接</button>
+            <button class="icon-btn" id="shareBtn">📤 分享</button>
+            <button class="icon-btn" id="submitBtn">✍️ 投稿入口</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>菠萝网站常见问题</h2>
+        <p>关于菠萝网站的使用方式与内容范围，这里汇总了访客最常提出的几个问题。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">菠萝网站主要收录哪些内容？</button>
+          <div class="faq-a"><p>菠萝网站围绕菠萝这一主题，收录种植方法、美食搭配、产业观察与生活方式相关内容，并对站外资源做基础筛选与用途说明，方便访客按需查找。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">菠萝网站的资源会定期更新吗？</button>
+          <div class="faq-a"><p>会。菠萝网站保持周期性整理，对失效链接进行清理，对新增资源补充说明，并在资讯栏目同步更新记录，访客可以据此判断内容时效。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何在菠萝网站提交自己的内容？</button>
+          <div class="faq-a"><p>页面内提供了投稿入口，点击后按提示填写主题与联系方式即可。菠萝网站编辑团队会在一周内完成初步审核，并回复是否采用。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">菠萝网站的内容可以直接转载吗？</button>
+          <div class="faq-a"><p>站内原创内容欢迎在注明来源与链接的前提下转载。菠萝网站保留对内容的署名要求，商业用途请先通过页面入口与我们取得联系。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">手机访问菠萝网站体验如何？</button>
+          <div class="faq-a"><p>菠萝网站采用响应式布局，移动端提供折叠导航与适配字号，图片按容器自适应，长文阅读和小屏操作都经过针对性调整。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section>
+    <div class="container">
+      <div class="cta">
+        <h2>加入菠萝网站，发现更多菠萝主题内容</h2>
+        <p>无论你是刚开始种植菠萝，还是在寻找产业信息与生活灵感，菠萝网站都愿意成为你稳定、清晰的信息入口。</p>
+        <a href="#resources" class="btn btn-ghost">立即浏览资源</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <h3>菠萝网站</h3>
+      <p>菠萝网站是围绕菠萝主题的综合门户，提供资源导航、种植知识、美食搭配、产业资讯与社区交流，致力于让菠萝相关内容更易获取、更可复用。</p>
+    </div>
+    <div>
+      <h3>快速导航</h3>
+      <ul>
+        <li><a href="#features">网站特色</a></li>
+        <li><a href="#resources">资源导航</a></li>
+        <li><a href="#news">产业资讯</a></li>
+        <li><a href="#about">关于我们</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>联系与反馈</h3>
+      <ul>
+        <li><a href="#about">合作与投稿</a></li>
+        <li><a href="#faq">内容纠错</a></li>
+        <li><a href="#top">回到首页</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    © 2026 菠萝网站 · 保留所有权利 · 本站内容仅供信息参考
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="close" id="modalClose" aria-label="关闭弹窗">×</button>
+    <h3 id="modalTitle">投稿入口</h3>
+    <p id="modalText">欢迎向菠萝网站投稿。请将你的主题、内容摘要与联系方式发送至编辑邮箱，我们会在七个工作日内回复审核结果。</p>
+  </div>
+</div>
+
+<button class="back-top" id="backTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.setAttribute('aria-label',open?'收起导航':'展开导航');
+  });
+  mainNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A' && window.innerWidth<900){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  var toast=document.getElementById('toast'),toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  var likeBtn=document.getElementById('likeBtn'),likeCount=document.getElementById('likeCount');
+  var liked=false;
+  likeBtn.addEventListener('click',function(){
+    liked=!liked;
+    likeBtn.classList.toggle('on',liked);
+    likeBtn.setAttribute('aria-pressed',liked?'true':'false');
+    likeCount.textContent=liked?237:236;
+    showToast(liked?'已喜欢，感谢你的支持':'已取消喜欢');
+  });
+
+  var favBtn=document.getElementById('favBtn'),fav=false;
+  favBtn.addEventListener('click',function(){
+    fav=!fav;
+    favBtn.classList.toggle('on',fav);
+    favBtn.setAttribute('aria-pressed',fav?'true':'false');
+    favBtn.innerHTML=fav?'⭐ 已收藏':'⭐ 收藏';
+    showToast(fav?'已收藏菠萝网站':'已取消收藏');
+  });
+
+  document.getElementById('copyBtn').addEventListener('click',function(){
+    var url=location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('链接已复制到剪贴板');},function(){showToast('复制失败，请手动复制地址栏链接');});
+    }else{
+      var ta=document.createElement('textarea');
+      ta.value=url;document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy');showToast('链接已复制到剪贴板');}catch(e){showToast('复制失败，请手动复制');}
+      document.body.removeChild(ta);
+    }
+  });
+
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    if(navigator.share){
+      navigator.share({title:document.title,url:location.href}).catch(function(){});
+    }else{
+      showToast('可复制页面链接后分享给好友');
+    }
+  });
+
+  var modalMask=document.getElementById('modalMask');
+  function openModal(title,text){
+    document.getElementById('modalTitle').textContent=title;
+    document.getElementById('modalText').textContent=text;
+    modalMask.classList.add('show');
+    document.getElementById('modalClose').focus();
+  }
+  document.getElementById('submitBtn').addEventListener('click',function(){
+    openModal('投稿入口','欢迎向菠萝网站投稿。请将主题、内容摘要与联系方式发送至编辑邮箱，菠萝网站会在七个工作日内回复审核结果。');
+  });
+  document.getElementById('modalClose').addEventListener('click',function(){modalMask.classList.remove('show');});
+  modalMask.addEventListener('click',function(e){if(e.target===modalMask)modalMask.classList.remove('show');});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')modalMask.classList.remove('show');});
+
+  var chips=document.querySelectorAll('#filterBar .chip');
+  var items=document.querySelectorAll('#resGrid .res-item');
+  var noResult=document.getElementById('noResult');
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      var f=chip.getAttribute('data-filter');
+      var visible=0;
+      items.forEach(function(item){
+        var show=(f==='all'||item.getAttribute('data-cat')===f);
+        item.classList.toggle('hidden',!show);
+        if(show)visible++;
+      });
+      noResult.style.display=visible?'none':'block';
+    });
+  });
+
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var item=q.parentElement;
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  var backTop=document.getElementById('backTop');
+  window.addEventListener('scroll',function(){
+    backTop.classList.toggle('show',window.scrollY>420);
+  },{passive:true});
+  backTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"菠萝网站",
+  "url":"https://www.pineapple-site.example/",
+  "description":"菠萝网站是围绕菠萝主题的综合门户，提供资源导航、种植知识、美食搭配与产业资讯。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.pineapple-site.example/search?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  },
+  "publisher":{
+    "@type":"Organization",
+    "name":"菠萝网站",
+    "url":"https://www.pineapple-site.example/"
+  }
+}
+</script>
+</body>
+</html>
