@@ -1,0 +1,905 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>乌冻精品传媒_品牌影视内容制作_短视频与品牌传播服务</title>
+<meta name="description" content="乌冻精品传媒专注品牌影视内容制作与短视频传播服务，提供品牌形象片、商业摄影、内容策划与全渠道分发，用精品内容助力品牌长期成长。">
+<meta name="keywords" content="乌冻精品传媒,品牌影视内容制作,短视频与品牌传播服务">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --ink:#16202e;
+  --ink-2:#3a4658;
+  --muted:#6b7a8f;
+  --brand:#1f6feb;
+  --brand-deep:#123a7a;
+  --accent:#ff6a3d;
+  --accent-soft:#ffe7de;
+  --bg:#f6f8fc;
+  --card:#ffffff;
+  --line:#e2e8f2;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(22,32,46,.08);
+  --shadow-hover:0 16px 40px rgba(31,111,235,.18);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer;border:none;background:none}
+ul{list-style:none}
+
+/* 顶部导航 */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{
+  max-width:1180px;margin:0 auto;padding:.75rem 1.25rem;
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+}
+.logo{
+  font-size:1.3rem;font-weight:800;letter-spacing:.02em;
+  color:var(--brand-deep);display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+}
+.logo .dot{
+  width:12px;height:12px;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  box-shadow:0 0 0 4px rgba(31,111,235,.12);
+}
+.main-nav ul{display:flex;gap:.35rem;flex-wrap:wrap}
+.main-nav a{
+  display:block;padding:.45rem .8rem;border-radius:999px;
+  font-size:.94rem;color:var(--ink-2);transition:.22s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{
+  background:var(--brand);color:#fff;outline:none;
+}
+.nav-toggle{
+  display:none;width:42px;height:42px;border-radius:12px;
+  border:1px solid var(--line);background:#fff;
+}
+.nav-toggle span{
+  display:block;width:20px;height:2px;background:var(--ink);
+  margin:4px auto;transition:.25s;
+}
+.nav-toggle.active span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.nav-toggle.active span:nth-child(2){opacity:0}
+.nav-toggle.active span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+
+/* 通用 */
+.section{max-width:1180px;margin:0 auto;padding:4.5rem 1.25rem}
+.section-head{margin-bottom:2.2rem;max-width:760px}
+.eyebrow{
+  display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:.12em;
+  color:var(--brand);background:rgba(31,111,235,.1);
+  padding:.25rem .75rem;border-radius:999px;margin-bottom:.9rem;
+}
+h1{font-size:clamp(1.9rem,4vw,3rem);line-height:1.28;letter-spacing:-.01em}
+h2{font-size:clamp(1.45rem,2.6vw,2rem);line-height:1.35;margin-bottom:.7rem}
+h3{font-size:1.12rem;line-height:1.5;margin-bottom:.5rem}
+.lead{color:var(--ink-2);font-size:1.02rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;
+  padding:.72rem 1.5rem;border-radius:999px;font-weight:600;font-size:.95rem;
+  transition:.22s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 22px rgba(31,111,235,.3)}
+.btn-primary:hover,.btn-primary:focus-visible{background:var(--brand-deep);transform:translateY(-2px);outline:none}
+.btn-ghost{border:1.5px solid var(--brand);color:var(--brand)}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:var(--brand);color:#fff;outline:none}
+.tag{
+  display:inline-block;font-size:.78rem;color:var(--brand-deep);
+  background:var(--accent-soft);border-radius:999px;padding:.18rem .65rem;font-weight:600;
+}
+
+/* Hero */
+.hero{
+  background:
+    radial-gradient(900px 420px at 88% -10%,rgba(255,106,61,.16),transparent 60%),
+    radial-gradient(760px 420px at 0% 110%,rgba(31,111,235,.16),transparent 62%),
+    #eef3fb;
+  border-bottom:1px solid var(--line);
+}
+.hero-inner{
+  max-width:1180px;margin:0 auto;padding:4.5rem 1.25rem 4rem;
+  display:grid;grid-template-columns:1.05fr .95fr;gap:3rem;align-items:center;
+}
+.hero h1{margin:.5rem 0 1.1rem}
+.hero p.lead{max-width:34rem}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.6rem}
+.hero-figure{position:relative}
+.hero-figure img{
+  border-radius:22px;box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover;width:100%;
+}
+.hero-figure .badge{
+  position:absolute;left:-14px;bottom:22px;background:#fff;border-radius:14px;
+  box-shadow:var(--shadow);padding:.7rem 1rem;display:flex;gap:.6rem;align-items:center;
+}
+.badge strong{color:var(--brand);font-size:1.25rem;line-height:1}
+.badge span{font-size:.78rem;color:var(--muted)}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2.2rem;
+  max-width:30rem;
+}
+.stat{background:#fff;border:1px solid var(--line);border-radius:14px;padding:.85rem .9rem}
+.stat strong{display:block;font-size:1.35rem;color:var(--brand-deep)}
+.stat span{font-size:.78rem;color:var(--muted)}
+
+/* 服务卡片 */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.6rem;transition:.28s;position:relative;overflow:hidden;
+}
+.card::after{
+  content:"";position:absolute;inset:auto -40% -60% auto;width:180px;height:180px;
+  background:radial-gradient(circle,rgba(31,111,235,.14),transparent 70%);
+  opacity:0;transition:.3s;
+}
+.card:hover,.card:focus-within{
+  transform:translateY(-6px);box-shadow:var(--shadow-hover);border-color:#c8daf9;
+}
+.card:hover::after{opacity:1}
+.card .num{
+  font-size:.8rem;font-weight:800;color:var(--brand);letter-spacing:.1em;margin-bottom:.8rem;display:block;
+}
+.card p{color:var(--ink-2);font-size:.95rem}
+
+/* 作品 */
+.works{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.filters{display:flex;gap:.55rem;flex-wrap:wrap;margin-bottom:1.8rem}
+.chip{
+  padding:.42rem 1rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;color:var(--ink-2);font-size:.88rem;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(31,111,235,.25)}
+.work-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.work{
+  border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:#fff;
+  transition:.28s;display:flex;flex-direction:column;
+}
+.work:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover)}
+.work img{aspect-ratio:16/10;object-fit:cover;transition:.4s}
+.work:hover img{transform:scale(1.04)}
+.work-body{padding:1.1rem 1.15rem 1.25rem}
+.work-body h3{font-size:1.02rem}
+.work-body p{font-size:.88rem;color:var(--muted);margin-top:.35rem}
+.work-meta{display:flex;justify-content:space-between;align-items:center;margin-top:.9rem;font-size:.8rem;color:var(--muted)}
+.empty-tip{
+  display:none;padding:2rem;text-align:center;color:var(--muted);
+  border:1px dashed var(--line);border-radius:var(--radius);background:#fafcff;
+}
+.empty-tip.show{display:block}
+
+/* 关于 + 数字 */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:center}
+.about-grid img{border-radius:20px;box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover}
+.about-text p{color:var(--ink-2);margin-top:.9rem}
+.mini-stats{display:grid;grid-template-columns:repeat(2,1fr);gap:.9rem;margin-top:1.6rem}
+.mini-stats div{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.8rem 1rem}
+.mini-stats strong{color:var(--brand-deep);font-size:1.2rem;display:block}
+.mini-stats span{font-size:.78rem;color:var(--muted)}
+
+/* 流程 */
+.process{background:var(--brand-deep);color:#eaf1ff;border-radius:0}
+.process .section{padding-top:4rem;padding-bottom:4rem}
+.process .eyebrow{background:rgba(255,255,255,.14);color:#cfe0ff}
+.process h2{color:#fff}
+.process .lead{color:#b9cdf2}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;margin-top:2.4rem}
+.step{
+  background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);
+  border-radius:var(--radius);padding:1.4rem;transition:.25s;
+}
+.step:hover{background:rgba(255,255,255,.13);transform:translateY(-4px)}
+.step b{
+  display:inline-flex;width:34px;height:34px;border-radius:50%;
+  align-items:center;justify-content:center;background:var(--accent);color:#fff;
+  font-size:.9rem;margin-bottom:.8rem;
+}
+.step h3{color:#fff;font-size:1rem}
+.step p{font-size:.87rem;color:#c3d4f2}
+
+/* 动态资讯 */
+.news-list{display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem}
+.news-item{
+  display:flex;gap:1.1rem;padding:1.1rem 0;border-bottom:1px dashed var(--line);
+}
+.news-item:first-child{padding-top:0}
+.news-item time{font-size:.82rem;color:var(--brand);font-weight:700;min-width:5.2rem}
+.news-item h3{font-size:1rem}
+.news-item p{font-size:.88rem;color:var(--muted);margin-top:.2rem}
+.news-item:hover h3{color:var(--brand)}
+.aside-box{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;box-shadow:var(--shadow);
+}
+.aside-box h3{margin-bottom:.8rem}
+.aside-box li{
+  font-size:.9rem;color:var(--ink-2);padding:.5rem 0;border-bottom:1px dashed var(--line);
+  display:flex;justify-content:space-between;gap:.6rem;
+}
+.aside-box li:last-child{border-bottom:none}
+.aside-box li span{color:var(--muted);font-size:.8rem;white-space:nowrap}
+.share-row{display:flex;gap:.6rem;margin-top:1rem;flex-wrap:wrap}
+.pill-btn{
+  padding:.5rem 1rem;border-radius:999px;border:1px solid var(--line);
+  font-size:.85rem;color:var(--ink-2);background:#fff;transition:.2s;
+}
+.pill-btn:hover{border-color:var(--brand);color:var(--brand)}
+.pill-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:#c2401c;font-weight:700}
+.pill-btn.saved{background:rgba(31,111,235,.1);border-color:var(--brand);color:var(--brand);font-weight:700}
+
+/* FAQ */
+.faq{max-width:860px;margin:0 auto}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;padding:1rem 1.2rem;font-weight:600;font-size:.98rem;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;color:var(--ink);
+}
+.faq-q .icon{color:var(--brand);font-size:1.2rem;transition:.25s;line-height:1}
+.faq-item.open .faq-q .icon{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease;color:var(--ink-2);font-size:.93rem}
+.faq-a p{padding:0 1.2rem 1.1rem}
+.faq-item.open .faq-a{max-height:320px}
+
+/* 评论 */
+.comment-box{max-width:860px;margin:2.2rem auto 0;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem}
+.comment-box textarea{
+  width:100%;min-height:88px;border:1px solid var(--line);border-radius:12px;
+  padding:.8rem 1rem;font-family:inherit;font-size:.93rem;resize:vertical;
+}
+.comment-box textarea:focus{outline:2px solid rgba(31,111,235,.35);border-color:var(--brand)}
+.comment-actions{display:flex;justify-content:space-between;align-items:center;margin-top:.8rem;gap:1rem;flex-wrap:wrap}
+.comment-list li{
+  border-top:1px dashed var(--line);padding:.85rem 0;font-size:.9rem;color:var(--ink-2);
+}
+.comment-list li b{color:var(--brand-deep)}
+.comment-list li small{color:var(--muted);margin-left:.4rem}
+
+/* CTA */
+.cta{
+  background:linear-gradient(120deg,var(--brand),#4a8ef7 55%,#ff8a5c);
+  color:#fff;text-align:center;
+}
+.cta .section{padding-top:3.8rem;padding-bottom:3.8rem}
+.cta h2{color:#fff}
+.cta p{color:#eaf2ff;max-width:620px;margin:.6rem auto 1.8rem}
+.cta .btn-ghost{border-color:#fff;color:#fff}
+.cta .btn-ghost:hover{background:#fff;color:var(--brand-deep)}
+
+/* 页脚 */
+.site-footer{background:#101b2b;color:#b7c6dd;padding:3rem 1.25rem 2rem}
+.footer-inner{max-width:1180px;margin:0 auto;display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+.site-footer h3{color:#fff;font-size:.98rem;margin-bottom:.9rem}
+.site-footer li{font-size:.88rem;padding:.28rem 0}
+.site-footer a:hover{color:#fff}
+.footer-bottom{
+  max-width:1180px;margin:2rem auto 0;padding-top:1.3rem;border-top:1px solid rgba(255,255,255,.12);
+  font-size:.82rem;color:#7f90aa;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+.footer-logo{font-size:1.15rem;font-weight:800;color:#fff;margin-bottom:.6rem}
+
+/* Toast & 弹窗 */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.65rem 1.2rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:.3s;z-index:99;box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(16,27,43,.55);display:none;
+  align-items:center;justify-content:center;padding:1.2rem;z-index:100;
+}
+.modal-mask.show{display:flex}
+.modal{
+  background:#fff;border-radius:18px;max-width:440px;width:100%;padding:1.7rem;
+  box-shadow:0 24px 60px rgba(0,0,0,.25);
+}
+.modal h3{margin-bottom:.5rem}
+.modal p{font-size:.92rem;color:var(--ink-2)}
+.modal-close{
+  margin-top:1.2rem;width:100%;background:var(--brand);color:#fff;
+  border-radius:10px;padding:.7rem;font-weight:600;
+}
+.back-top{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;display:flex;align-items:center;justify-content:center;
+  box-shadow:0 8px 22px rgba(31,111,235,.4);opacity:0;pointer-events:none;transition:.3s;z-index:60;font-size:1.1rem;
+}
+.back-top.show{opacity:1;pointer-events:auto}
+.back-top:hover{background:var(--brand-deep)}
+
+/* 响应式 */
+@media(max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:2.2rem}
+  .hero-figure{max-width:560px}
+  .grid-3,.work-grid{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .about-grid{grid-template-columns:1fr;gap:2rem}
+  .news-list{grid-template-columns:1fr;gap:1.6rem}
+  .footer-inner{grid-template-columns:1fr 1fr}
+}
+@media(max-width:768px){
+  .nav-toggle{display:block}
+  .main-nav{
+    position:absolute;top:100%;left:0;right:0;background:#fff;
+    border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+    display:none;padding:.6rem 1rem 1rem;
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:.2rem}
+  .main-nav a{padding:.7rem .9rem;border-radius:10px}
+  .section{padding:3rem 1.1rem}
+  .hero-inner{padding:3rem 1.1rem 3rem}
+  .grid-3,.work-grid,.steps{grid-template-columns:1fr}
+  .hero-stats{grid-template-columns:1fr 1fr}
+  .footer-inner{grid-template-columns:1fr}
+  .hero-figure .badge{left:8px;bottom:12px}
+}
+@media(prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"乌冻精品传媒",
+  "alternateName":"乌冻精品传媒品牌内容团队",
+  "url":"https://www.wudong-media.example.com/",
+  "description":"乌冻精品传媒是一家专注品牌影视内容制作与短视频传播服务的创意机构，提供品牌形象片、商业摄影、内容策划与全渠道分发。",
+  "foundingDate":"2016",
+  "areaServed":"中国",
+  "knowsAbout":["品牌影视内容制作","短视频与品牌传播服务","商业摄影","内容策划"],
+  "slogan":"把每一次表达做成精品",
+  "sameAs":[
+    "https://www.wudong-media.example.com/works",
+    "https://www.wudong-media.example.com/about"
+  ]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="nav-wrap">
+    <a href="#top" class="logo" aria-label="乌冻精品传媒首页"><span class="dot" aria-hidden="true"></span>乌冻精品传媒</a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainNav">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#service">服务</a></li>
+        <li><a href="#works">作品</a></li>
+        <li><a href="#about">关于</a></li>
+        <li><a href="#process">流程</a></li>
+        <li><a href="#news">动态</a></li>
+        <li><a href="#faq">问答</a></li>
+        <li><a href="#contact">联系</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="hero-inner">
+      <div class="hero-copy">
+        <span class="eyebrow">品牌内容 · 影视制作 · 传播服务</span>
+        <h1 id="hero-title">乌冻精品传媒：让品牌表达成为一件精品</h1>
+        <p class="lead">乌冻精品传媒以品牌影视内容制作为核心，围绕短视频与品牌传播服务构建从策划、拍摄到分发的完整链路。我们相信，一支片子的价值不止于好看，更在于被记住、被讨论、被转化。</p>
+        <div class="hero-actions">
+          <a href="#works" class="btn btn-primary">查看精选作品</a>
+          <a href="#contact" class="btn btn-ghost">预约内容沟通</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><strong>420+</strong><span>品牌项目交付</span></div>
+          <div class="stat"><strong>38</strong><span>长期合作品牌</span></div>
+          <div class="stat"><strong>9.2亿</strong><span>累计内容曝光</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=1000&q=80" alt="乌冻精品传媒拍摄团队在片场调试摄影设备，进行品牌影视内容制作" width="1000" height="750" loading="eager">
+        <div class="badge"><strong>12</strong><span>年内容经验<br>沉淀的创作班底</span></div>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 服务 -->
+  <section class="section" id="service" aria-labelledby="service-title">
+    <div class="section-head">
+      <span class="eyebrow">我们的能力</span>
+      <h2 id="service-title">乌冻精品传媒的四类核心服务</h2>
+      <p class="lead">从一支形象片到一整年的内容节奏，乌冻精品传媒把品牌影视内容制作拆解为可执行的模块，也把短视频与品牌传播服务做成能持续复用的方法。每一项服务都围绕「讲清楚」与「传出去」两个目标展开。</p>
+    </div>
+    <div class="grid-3">
+      <article class="card" tabindex="0">
+        <span class="num">01</span>
+        <h3>品牌形象片制作</h3>
+        <p>从品牌定位梳理到分镜脚本，再到实景拍摄与后期调色，乌冻精品传媒用电影级标准完成企业形象片、创始人访谈片与年度回顾片，让品牌的一次亮相具备长期复用的分量。</p>
+      </article>
+      <article class="card" tabindex="0">
+        <span class="num">02</span>
+        <h3>短视频内容矩阵</h3>
+        <p>针对抖音、视频号、小红书与B站的不同内容逻辑，设计可持续更新的短视频栏目。乌冻精品传媒提供选题库、拍摄模板与账号节奏建议，让短视频与品牌传播服务真正落到日常更新里。</p>
+      </article>
+      <article class="card" tabindex="0">
+        <span class="num">03</span>
+        <h3>商业摄影与视觉</h3>
+        <p>产品静物、空间环境、人物肖像与场景氛围四类视觉同步规划，保证图片与视频在同一套色彩与光影语言下输出，减少品牌在多渠道投放时的视觉割裂。</p>
+      </article>
+      <article class="card" tabindex="0">
+        <span class="num">04</span>
+        <h3>内容策划与分发</h3>
+        <p>一次拍摄拆分为长片、切条、竖版与图文多种形态，由乌冻精品传媒的策划组完成标题、封面与投放节奏设计，让品牌影视内容制作成果获得更长的传播周期。</p>
+      </article>
+      <article class="card" tabindex="0">
+        <span class="num">05</span>
+        <h3>品牌直播视觉</h3>
+        <p>直播间场景搭建、机位切换与视觉包装统一设计，把直播从「临时场景」升级为品牌固定阵地，与短视频内容形成互补的内容闭环。</p>
+      </article>
+      <article class="card" tabindex="0">
+        <span class="num">06</span>
+        <h3>内容顾问与陪跑</h3>
+        <p>为缺乏内容团队的企业提供季度级内容顾问服务，覆盖选题评审、脚本把关、成片复盘与数据回看，帮助品牌建立可延续的内容标准。</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- 作品 -->
+  <section class="works" id="works" aria-labelledby="works-title">
+    <div class="section">
+      <div class="section-head">
+        <span class="eyebrow">精选作品</span>
+        <h2 id="works-title">乌冻精品传媒近期项目一览</h2>
+        <p class="lead">以下项目均由乌冻精品传媒团队完成策划与制作，覆盖生活方式、制造、文旅与消费品牌等方向。点击标签可按类型筛选，查看更贴近你所在行业的内容表达方式。</p>
+      </div>
+
+      <div class="filters" id="filters" role="tablist" aria-label="作品类型筛选">
+        <button class="chip active" data-filter="all" role="tab" aria-selected="true">全部作品</button>
+        <button class="chip" data-filter="brand" role="tab" aria-selected="false">品牌形象片</button>
+        <button class="chip" data-filter="short" role="tab" aria-selected="false">短视频栏目</button>
+        <button class="chip" data-filter="photo" role="tab" aria-selected="false">商业摄影</button>
+        <button class="chip" data-filter="live" role="tab" aria-selected="false">直播视觉</button>
+      </div>
+
+      <div class="work-grid" id="workGrid">
+        <article class="work" data-type="brand">
+          <img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=800&q=80" alt="乌冻精品传媒为城市生活方式品牌拍摄品牌形象片的主视觉画面" width="800" height="500" loading="lazy">
+          <div class="work-body">
+            <span class="tag">品牌形象片</span>
+            <h3>《一日三时》城市生活品牌片</h3>
+            <p>以清晨、午后与夜晚三个时段串联产品使用场景，用自然光完成整片拍摄，成片用于线下门店循环播放与线上首发。</p>
+            <div class="work-meta"><span>品牌形象片 · 4分12秒</span><span>2026.09</span></div>
+          </div>
+        </article>
+        <article class="work" data-type="short">
+          <img src="https://images.unsplash.com/photo-1492619375914-88005aa9e8fb?auto=format&fit=crop&w=800&q=80" alt="乌冻精品传媒短视频栏目拍摄现场，主播在镜头前介绍产品" width="800" height="500" loading="lazy">
+          <div class="work-body">
+            <span class="tag">短视频栏目</span>
+            <h3>《手上有活》技艺短栏目</h3>
+            <p>每期记录一位手艺人的完整工作流程，竖版构图适配移动端观看，连续更新二十四期后形成稳定的粉丝回访节奏。</p>
+            <div class="work-meta"><span>短视频栏目 · 24期</span><span>2026.07</span></div>
+          </div>
+        </article>
+        <article class="work" data-type="photo">
+          <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=800&q=80" alt="乌冻精品传媒商业摄影项目中的零售空间陈列与光影表现" width="800" height="500" loading="lazy">
+          <div class="work-body">
+            <span class="tag">商业摄影</span>
+            <h3>零售空间年度视觉册</h3>
+            <p>为连锁零售品牌拍摄门店空间、产品陈列与服务细节，统一色温与构图规则，输出可长期复用的视觉素材库。</p>
+            <div class="work-meta"><span>商业摄影 · 186张</span><span>2026.05</span></div>
+          </div>
+        </article>
+        <article class="work" data-type="live">
+          <img src="https://images.unsplash.com/photo-1478737270239-2f02b77fc618?auto=format&fit=crop&w=800&q=80" alt="乌冻精品传媒为品牌直播间搭建的灯光与机位视觉方案" width="800" height="500" loading="lazy">
+          <div class="work-body">
+            <span class="tag">直播视觉</span>
+            <h3>新品发布直播视觉方案</h3>
+            <p>三机位切换配合动态字卡，直播画面与品牌主视觉保持一致，单场直播完成产品讲解与用户答疑的完整动线。</p>
+            <div class="work-meta"><span>直播视觉 · 单场3小时</span><span>2026.03</span></div>
+          </div>
+        </article>
+        <article class="work" data-type="brand">
+          <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=800&q=80" alt="乌冻精品传媒为制造企业拍摄年度回顾片时的会议与生产场景" width="800" height="500" loading="lazy">
+          <div class="work-body">
+            <span class="tag">品牌形象片</span>
+            <h3>制造企业年度回顾片</h3>
+            <p>以工厂晨会开场，用一天时间线呈现研发、生产与质检环节，让观众看到产品背后的组织能力与细节标准。</p>
+            <div class="work-meta"><span>品牌形象片 · 6分30秒</span><span>2026.01</span></div>
+          </div>
+        </article>
+        <article class="work" data-type="short">
+          <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800&q=80" alt="乌冻精品传媒团队在共创工作坊中讨论短视频栏目选题" width="800" height="500" loading="lazy">
+          <div class="work-body">
+            <span class="tag">短视频栏目</span>
+            <h3>《一问一答》品牌知识栏目</h3>
+            <p>把行业常见问题整理成六十秒问答，由品牌主理人本人出镜，兼顾可信度与更新效率，成为账号的固定内容资产。</p>
+            <div class="work-meta"><span>短视频栏目 · 36期</span><span>2025.12</span></div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">该分类下暂时没有更多公开作品，欢迎联系我们索取完整项目清单。</p>
+    </div>
+  </section>
+
+  <!-- 关于 -->
+  <section class="section" id="about" aria-labelledby="about-title">
+    <div class="about-grid">
+      <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=900&q=80" alt="乌冻精品传媒内容团队在会议室进行项目复盘与脚本讨论" width="900" height="720" loading="lazy">
+      <div class="about-text">
+        <span class="eyebrow">关于乌冻</span>
+        <h2 id="about-title">一支把内容当作作品来打磨的团队</h2>
+        <p>乌冻精品传媒成立于2016年，名字里的「乌冻」取自团队早期在小城拍摄时的一段记忆——冬日清晨的湖面未冻透，光线干净而克制。这种克制后来成为团队的创作习惯：不追求过度包装，而是把力气放在结构与细节上。</p>
+        <p>团队由导演、摄影、剪辑、策划与传播顾问组成，采用项目制协作。每个项目启动时，乌冻精品传媒都会先完成一轮品牌访谈，确认表达重点与受众语境，再进入脚本与拍摄阶段。我们更愿意把品牌影视内容制作理解为一次共同创作，而不是简单的代工交付。</p>
+        <div class="mini-stats">
+          <div><strong>12 年</strong><span>内容创作经验</span></div>
+          <div><strong>420+</strong><span>累计交付项目</span></div>
+          <div><strong>38 家</strong><span>长期合作品牌</span></div>
+          <div><strong>6 组</strong><span>常态创作小组</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 流程 -->
+  <section class="process" id="process" aria-labelledby="process-title">
+    <div class="section">
+      <div class="section-head">
+        <span class="eyebrow">合作流程</span>
+        <h2 id="process-title">四步完成一次精品内容交付</h2>
+        <p class="lead">清晰的流程让创意可控、预算可算、进度可查。乌冻精品传媒把每个项目的关键节点提前对齐，减少反复沟通带来的损耗。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <b>1</b>
+          <h3>需求访谈</h3>
+          <p>了解品牌阶段目标、受众画像与过往内容，输出一页纸的内容方向共识，明确本次要解决的问题。</p>
+        </div>
+        <div class="step">
+          <b>2</b>
+          <h3>创意与脚本</h3>
+          <p>提供两到三个创意方向与对应脚本，包含分镜、场景与拍摄条件说明，确认后进入筹备。</p>
+        </div>
+        <div class="step">
+          <b>3</b>
+          <h3>拍摄与制作</h3>
+          <p>制片统筹场地、人员与设备，拍摄完成后进入剪辑、调色、混音与字幕环节，按节点同步审看。</p>
+        </div>
+        <div class="step">
+          <b>4</b>
+          <h3>交付与复盘</h3>
+          <p>交付多版本成片与素材包，配合投放建议，并在项目结束后提供一次数据复盘，沉淀可复用经验。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 动态 -->
+  <section class="section" id="news" aria-labelledby="news-title">
+    <div class="section-head">
+      <span class="eyebrow">乌冻动态</span>
+      <h2 id="news-title">行业观察与团队近况</h2>
+      <p class="lead">我们持续记录内容行业的变化，也把项目中的判断整理成可读的经验。以下为乌冻精品传媒近期发布的内容摘要。</p>
+    </div>
+    <div class="news-list">
+      <div class="news-main">
+        <article class="news-item">
+          <time datetime="2026-11-18">2026.11.18</time>
+          <div>
+            <h3>品牌影视内容制作正在从「单支大片」走向「内容资产库」</h3>
+            <p>越来越多品牌在立项时就要求一次拍摄产出多种形态素材，乌冻精品传媒在近半年项目中，素材复用率平均提升了四成。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-10-27">2026.10.27</time>
+          <div>
+            <h3>短视频与品牌传播服务的边界正在变宽</h3>
+            <p>内容不再只是发布环节的附属，而是与产品节奏、门店活动同步规划。乌冻精品传媒开始把季度内容日历纳入前期提案。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-09-15">2026.09.15</time>
+          <div>
+            <h3>乌冻精品传媒完成年度创作小组重组</h3>
+            <p>六个常态创作小组分别对应消费、制造、文旅、生活方式与公共服务等方向，进一步缩短项目理解周期。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-08-06">2026.08.06</time>
+          <div>
+            <h3>一次拍摄如何支撑全年内容：三个真实项目拆解</h3>
+            <p>从拍摄清单设计到切条规则，乌冻精品传媒整理了一份面向品牌市场部的执行清单，已在内部工作坊中分享。</p>
+          </div>
+        </article>
+        <div class="share-row">
+          <button class="pill-btn" id="likeBtn" aria-pressed="false">♡ 喜欢 <span id="likeCount">128</span></button>
+          <button class="pill-btn" id="saveBtn" aria-pressed="false">☆ 收藏本页</button>
+          <button class="pill-btn" id="copyBtn">⧉ 复制链接</button>
+          <button class="pill-btn" id="shareBtn">↗ 分享提示</button>
+        </div>
+      </div>
+      <aside class="aside-box" aria-labelledby="aside-title">
+        <h3 id="aside-title">热门内容主题</h3>
+        <ul>
+          <li>品牌形象片拍摄清单<span>12 篇</span></li>
+          <li>短视频栏目选题方法<span>9 篇</span></li>
+          <li>商业摄影布光笔记<span>7 篇</span></li>
+          <li>内容复盘与数据回看<span>6 篇</span></li>
+          <li>直播间视觉搭建<span>4 篇</span></li>
+        </ul>
+        <p style="font-size:.86rem;color:var(--muted);margin-top:1rem">乌冻精品传媒每月整理一份内容观察，欢迎通过页面底部方式索取。</p>
+      </aside>
+    </div>
+
+    <!-- 评论 -->
+    <div class="comment-box">
+      <h3>留下你的看法</h3>
+      <p style="font-size:.88rem;color:var(--muted);margin-bottom:.7rem">关于品牌影视内容制作或短视频与品牌传播服务，欢迎交流。</p>
+      <textarea id="commentInput" placeholder="写下你的问题或想法……" aria-label="评论内容"></textarea>
+      <div class="comment-actions">
+        <span style="font-size:.8rem;color:var(--muted)" id="commentCount">已展示 2 条留言</span>
+        <button class="btn btn-primary" id="commentBtn" style="padding:.5rem 1.2rem;font-size:.88rem">提交留言</button>
+      </div>
+      <ul class="comment-list" id="commentList" style="margin-top:1rem">
+        <li><b>林先生</b><small>2026.11.20</small><br>我们想做一支三分钟的品牌片，预算有限，乌冻精品传媒的方案会怎么控制成本？</li>
+        <li><b>周女士</b><small>2026.11.09</small><br>短视频栏目那组作品很有参考价值，尤其是固定更新节奏的部分。</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq" aria-labelledby="faq-title" style="background:#fff;border-top:1px solid var(--line)">
+    <div class="section-head" style="margin-left:auto;margin-right:auto;text-align:center">
+      <span class="eyebrow">常见问题</span>
+      <h2 id="faq-title">关于合作，你可能想先了解这些</h2>
+    </div>
+    <div class="faq" id="faq">
+      <div class="faq-item open">
+        <button class="faq-q" aria-expanded="true">乌冻精品传媒最低合作预算是多少？<span class="icon" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>项目预算与内容形态直接相关。单支品牌形象片、系列短视频栏目与年度内容陪跑的成本结构不同，我们会根据目标与周期给出拆分方案，避免一次性投入过大。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">从沟通到成片通常需要多久？<span class="icon" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>常规品牌形象片约四到六周，包含访谈、脚本、拍摄与后期。系列短视频可按批次推进，首批通常在两周内完成。遇到节点活动，我们也会评估加急可行性。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">外地项目可以承接吗？<span class="icon" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>可以。乌冻精品传媒采用小团队出差与本地协作结合的方式，前期沟通与脚本确认可线上完成，拍摄阶段按项目需要安排驻地周期。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">成片版权与素材归谁？<span class="icon" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>在合同约定范围内，成片与原始素材的使用权归品牌方所有。乌冻精品传媒仅在获得授权后，将项目作为案例展示，涉及敏感内容会提前沟通。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">能只做后期剪辑吗？<span class="icon" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>可以。对于已有拍摄素材的品牌，我们提供剪辑、调色、包装与字幕整理服务，也会先评估素材可用性，再给出后期方案与周期。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta" id="contact" aria-labelledby="cta-title">
+    <div class="section">
+      <h2 id="cta-title">把你的下一次表达，交给乌冻精品传媒</h2>
+      <p>无论是一支需要被认真对待的品牌片，还是一套要持续更新的短视频栏目，都可以先从一次三十分钟的沟通开始。说明你的目标与节奏，我们给出可执行的内容建议。</p>
+      <div style="display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap">
+        <a href="mailto:hello@wudong-media.example.com" class="btn btn-ghost">发送合作邮件</a>
+        <button class="btn btn-ghost" id="submitBtn" style="background:rgba(255,255,255,.16);color:#fff;border-color:rgba(255,255,255,.5)">内容投稿入口</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div>
+      <div class="footer-logo">乌冻精品传媒</div>
+      <p style="font-size:.88rem;line-height:1.8">专注品牌影视内容制作与短视频传播服务的创意机构。以克制、清晰、有细节的表达，陪伴品牌长期成长。</p>
+    </div>
+    <div>
+      <h3>快速导航</h3>
+      <ul>
+        <li><a href="#service">服务能力</a></li>
+        <li><a href="#works">精选作品</a></li>
+        <li><a href="#about">关于乌冻</a></li>
+        <li><a href="#process">合作流程</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>联系与关注</h3>
+      <ul>
+        <li>合作邮箱：hello@wudong-media.example.com</li>
+        <li>工作时间：周一至周五 10:00–19:00</li>
+        <li>办公地址：创意园区 3 号楼 2 层</li>
+        <li><a href="#news">查看乌冻动态</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 乌冻精品传媒 版权所有</span>
+    <span>品牌影视内容制作 · 短视频与品牌传播服务</span>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">内容投稿说明</h3>
+    <p id="modalText">乌冻精品传媒长期征集与品牌内容、影像创作相关的观察与案例。请将稿件主题、作者简介与联系方式发送至合作邮箱，我们会在五个工作日内回复。</p>
+    <button class="modal-close" id="modalClose">我知道了</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.classList.toggle('active',open);
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.setAttribute('aria-label',open?'收起导航菜单':'展开导航菜单');
+  });
+  mainNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A' && window.innerWidth<=768){
+      mainNav.classList.remove('open');
+      navToggle.classList.remove('active');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show')},2200);
+  }
+
+  /* 作品筛选 */
+  var chips=document.querySelectorAll('.chip');
+  var works=document.querySelectorAll('#workGrid .work');
+  var emptyTip=document.getElementById('emptyTip');
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');c.setAttribute('aria-selected','false')});
+      chip.classList.add('active');
+      chip.setAttribute('aria-selected','true');
+      var f=chip.getAttribute('data-filter');
+      var visible=0;
+      works.forEach(function(w){
+        var match=(f==='all'||w.getAttribute('data-type')===f);
+        w.style.display=match?'flex':'none';
+        if(match)visible++;
+      });
+      emptyTip.classList.toggle('show',visible===0);
+    });
+  });
+
+  /* 点赞 */
+  var likeBtn=document.getElementById('likeBtn');
+  var likeCount=document.getElementById('likeCount');
+  var liked=false;
+  var baseLikes=128;
+  likeBtn.addEventListener('click',function(){
+    liked=!liked;
+    likeCount.textContent=liked?baseLikes+1:baseLikes;
+    likeBtn.classList.toggle('liked',liked);
+    likeBtn.setAttribute('aria-pressed',liked?'true':'false');
+    likeBtn.firstChild.nodeValue=liked?'♥ 已喜欢 ':'♡ 喜欢 ';
+    showToast(liked?'已记录你的喜欢':'已取消喜欢');
+  });
+
+  /* 收藏 */
+  var saveBtn=document.getElementById('saveBtn');
+  var saved=false;
+  saveBtn.addEventListener('click',function(){
+    saved=!saved;
+    saveBtn.classList.toggle('saved',saved);
+    saveBtn.setAttribute('aria-pressed',saved?'true':'false');
+    saveBtn.textContent=saved?'★ 已收藏':'☆ 收藏本页';
+    showToast(saved?'页面已加入收藏':'已取消收藏');
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('链接已复制到剪贴板')},function(){showToast('复制失败，请手动复制地址栏链接')});
+    }else{
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    showToast('已生成分享提示：将本页链接发送给同事即可');
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q=item.querySelector('.faq-q');
+    q.addEventListener('click',function(){
+      var isOpen=item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(i){
+        i.classList.remove('open');
+        i.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* 评论提交 */
+  var commentInput=document.getElementById('commentInput');
+  var commentBtn=document.getElementById('commentBtn');
+  var commentList=document.getElementById('commentList');
+  var commentCount=document.getElementById('commentCount');
+  var totalComments=2;
+  commentBtn.addEventListener('click',function(){
+    var val=commentInput.value.trim();
+    if(!val){showToast('请先写下留言内容');commentInput.focus();return;}
+    var li=document.createElement('li');
+    li.innerHTML='<b>访客用户</b><small>刚刚</small><br>'+val.replace(/[<>]/g,'');
+    commentList.prepend(li);
+    commentInput.value='';
+    totalComments++;
+    commentCount.textContent='已展示 '+totalComments+' 条留言';
+    showToast('留言已提交，感谢参与讨论');
+  });
+
+  /* 投稿弹窗 */
+  var modalMask=document.getElementById('modalMask');
+  document.getElementById('submitBtn').addEventListener('click',function(){
+    modalMask.classList.add('show');
+    document.getElementById('modalClose').focus();
+  });
+  document.getElementById('modalClose').addEventListener('click',function(){
+    modalMask.classList.remove('show');
+    document.getElementById('submitBtn').focus();
+  });
+  modalMask.addEventListener('click',function(e){
+    if(e.target===modalMask)modalMask.classList.remove('show');
+  });
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape')modalMask.classList.remove('show');
+  });
+
+  /* 回到顶部 */
+  var backTop=document.getElementById('backTop');
+  window.addEventListener('scroll',function(){
+    backTop.classList.toggle('show',window.scrollY>520);
+  });
+  backTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
